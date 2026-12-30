@@ -1,4 +1,4 @@
-<img src="images/header.svg" width="100%" alt="Prajith Malepati. I build things I want.">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="images/banner-still.webp"><img src="images/banner.webp" width="100%" alt="Prajith Malepati. I build things I want."></picture>
 
 ### [Aurora](https://github.com/prajithmalepati/Aurora)
 
