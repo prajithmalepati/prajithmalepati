@@ -1,20 +1,18 @@
-<img src="images/header.svg" width="100%" alt="Prajith Malepati. I build things for the screen.">
+<img src="images/header.svg" width="100%" alt="Prajith Malepati. I build things I want.">
 
-### Aurora
+### [Aurora](https://github.com/prajithmalepati/Aurora)
 
-**[Aurora](https://github.com/prajithmalepati/Aurora)** is my free, open source music player for the music you own. It runs on Windows and Linux, works offline and needs no account. The northern lights take their colors from the album cover and move with the music.
+My music player. Plays the files you own, works offline, no account. Windows and Linux.
 
 <a href="https://github.com/prajithmalepati/Aurora"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/prajithmalepati/Aurora/main/docs/images/skies-still.webp"><img src="https://raw.githubusercontent.com/prajithmalepati/Aurora/main/docs/images/skies.webp" width="100%" alt="Aurora playing four albums in turn, with northern lights in the colors of each cover"></picture></a>
 
-<p align="center"><a href="https://github.com/prajithmalepati/Aurora/releases/latest"><b>Download</b></a> &nbsp;·&nbsp; <a href="https://github.com/prajithmalepati/Aurora"><b>Source</b></a> &nbsp;·&nbsp; built with Tauri, Rust and TypeScript</p>
+<p align="center"><a href="https://github.com/prajithmalepati/Aurora/releases/latest"><b>Download</b></a> &nbsp;·&nbsp; <a href="https://github.com/prajithmalepati/Aurora"><b>Source</b></a></p>
 
-### Fixes in other projects
-
-I also fix bugs in open source tools, mostly the kind that only show up on Windows or with unusual files.
+### Merged PRs
 
 <!-- merged:start -->
 
-| | Project | Merged |
+| | Project | PRs |
 |---|---|---|
 | <img src="https://github.com/sharkdp.png?size=48" width="24" height="24" alt=""> | **[bat](https://github.com/sharkdp/bat)**<br>★&nbsp;62k | [Detect IO circles on Windows, so `bat a.txt >> a.txt` ends](https://github.com/sharkdp/bat/pull/4376) |
 | <img src="https://github.com/pnpm.png?size=48" width="24" height="24" alt=""> | **[pnpm](https://github.com/pnpm/pnpm)**<br>★&nbsp;37k | [fix: accept scoped packages and colons in property paths](https://github.com/pnpm/pnpm/pull/19454)<br>[fix(exec): run bins from paths with `%` or `^` on Windows](https://github.com/pnpm/pnpm/pull/19455) |
@@ -23,4 +21,4 @@ I also fix bugs in open source tools, mostly the kind that only show up on Windo
 
 <!-- merged:end -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stats-dark.svg"><img src="images/stats-light.svg" width="100%" alt="How many of my pull requests were merged, and the languages in my own projects"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/stats-dark.svg"><img src="images/stats-light.svg" width="100%" alt="PR counts and languages"></picture>

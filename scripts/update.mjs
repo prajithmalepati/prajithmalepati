@@ -72,7 +72,7 @@ function table(merged, repos) {
     const [owner, name] = repo.full_name.split('/')
     return `| <img src="https://github.com/${owner}.png?size=48" width="24" height="24" alt=""> | **[${name}](${repo.html_url})**<br>★&nbsp;${compact(repo.stargazers_count)} | ${lines.join('<br>')} |`
   })
-  return ['| | Project | Merged |', '|---|---|---|', ...rows].join('\n')
+  return ['| | Project | PRs |', '|---|---|---|', ...rows].join('\n')
 }
 
 function card(theme, { merged, projects, open, langs }) {
@@ -82,9 +82,9 @@ function card(theme, { merged, projects, open, langs }) {
   const W = 846, left = 28, width = W - 2 * left, gap = 3
   const plural = (n, one, many) => (n === 1 ? one : many)
   const tiles = [
-    [merged, plural(merged, 'pull request merged', 'pull requests merged')],
-    [projects, plural(projects, 'open source project', 'open source projects')],
-    [open, 'waiting for review'],
+    [merged, plural(merged, 'PR merged', 'PRs merged')],
+    [projects, plural(projects, 'project', 'projects')],
+    [open, plural(open, 'open PR', 'open PRs')],
   ].map(([n, label], i) => {
     const x = left + (i * width) / 3
     return `<text x="${x}" y="66" class="n">${n}</text><text x="${x}" y="91" class="l">${label}</text>`
@@ -103,13 +103,13 @@ function card(theme, { merged, projects, open, langs }) {
     const at = left + (i * width) / 4
     return `<circle cx="${at + 5}" cy="185" r="5" fill="${c.bars[langs.indexOf(l)]}"/><text x="${at + 18}" y="190" class="k">${xml(l.name)} <tspan class="p">${l.percent}%</tspan></text>`
   }).join('')
-  const label = `${merged} pull requests merged in ${projects} open source projects, ${open} waiting for review. Languages in my own projects: ${shown.map(l => `${l.name} ${l.percent}%`).join(', ')}.`
+  const label = `${merged} PRs merged, ${projects} projects, ${open} open. Languages in my repos: ${shown.map(l => `${l.name} ${l.percent}%`).join(', ')}.`
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="214" viewBox="0 0 ${W} 214" role="img" aria-label="${xml(label)}">
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:${c.text}}.n{font-size:42px;font-weight:600;letter-spacing:-1px}.l{font-size:15px;fill:${c.soft}}.h{font-size:13px;fill:${c.soft}}.k{font-size:14px}.p{fill:${c.soft}}</style>
 <rect x=".5" y=".5" width="${W - 1}" height="213" rx="12" fill="none" stroke="${c.line}"/>
 ${tiles}
-<text x="${left}" y="138" class="h">Languages in my own projects</text>
+<text x="${left}" y="138" class="h">Languages in my repos</text>
 ${bar}
 ${legend}
 </svg>
