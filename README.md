@@ -2,11 +2,11 @@
 
 ### [Aurora](https://github.com/prajithmalepati/Aurora)
 
-My music player. Plays the files you own, works offline, no account. Windows and Linux.
+My music player for Windows and Linux. Plays the files you own, works offline, no account.
 
 <a href="https://github.com/prajithmalepati/Aurora"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/prajithmalepati/Aurora/main/docs/images/skies-still.webp"><img src="https://raw.githubusercontent.com/prajithmalepati/Aurora/main/docs/images/skies.webp" width="100%" alt="Aurora playing four albums in turn, with northern lights in the colors of each cover"></picture></a>
 
-<p align="center"><a href="https://github.com/prajithmalepati/Aurora/releases/latest"><b>Download</b></a> &nbsp;·&nbsp; <a href="https://github.com/prajithmalepati/Aurora"><b>Source</b></a></p>
+<p align="center"><a href="https://github.com/prajithmalepati/Aurora/releases/latest"><b>Download</b></a> &nbsp;·&nbsp; <a href="https://prajithmalepati.github.io/Aurora/"><b>Website</b></a> &nbsp;·&nbsp; <a href="https://github.com/prajithmalepati/Aurora"><b>Source</b></a></p>
 
 ### Merged PRs
 
