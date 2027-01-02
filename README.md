@@ -20,6 +20,7 @@ My music player for Windows and Linux. Plays the files you own, works offline, n
 | <img src="https://github.com/dandavison.png?size=48" width="24" height="24" alt=""> | **[delta](https://github.com/dandavison/delta)**<br>★&nbsp;33k | [Show non-ASCII file names instead of git's octal escapes](https://github.com/dandavison/delta/pull/2502) |
 | <img src="https://github.com/gelenmedya.png?size=48" width="24" height="24" alt=""> | **[rustyfiles](https://github.com/gelenmedya/rustyfiles)**<br>★&nbsp;29k | [A repeating event cut in two is no longer twice in the Dock calendar](https://github.com/gelenmedya/rustyfiles/pull/9027)<br>[Code and line breaks in HTML keep their lines in previews](https://github.com/gelenmedya/rustyfiles/pull/8999)<br>[The Dock calendar shows events from other time zones at the right hour](https://github.com/gelenmedya/rustyfiles/pull/8994)<br>[and 17 more](https://github.com/gelenmedya/rustyfiles/pulls?q=is%3Apr%20is%3Amerged%20author%3Aprajithmalepati) |
 | <img src="https://github.com/alecthomas.png?size=48" width="24" height="24" alt=""> | **[chroma](https://github.com/alecthomas/chroma)**<br>★&nbsp;5k | [fix(lexers): end C++ and Metal attributes at their own \]\]](https://github.com/alecthomas/chroma/pull/1961) |
+| <img src="https://github.com/ron-rs.png?size=48" width="24" height="24" alt=""> | **[ron](https://github.com/ron-rs/ron)**<br>★&nbsp;4k | [Fix reversed error spans for suffixed integers with a leading underscore](https://github.com/ron-rs/ron/pull/690) |
 
 <!-- merged:end -->
 
